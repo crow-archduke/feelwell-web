@@ -63,31 +63,31 @@
   "reports": [
     {
       "title": "Souhrnná zpráva z inkubační fáze projektu",
-      "url": "https://www.feelwell.cz/_files/ugd/638ac9_5a447ac93ceb4340a843b5df300c0a9b.pdf"
+      "file": "uploads/dokumenty/souhrnna-zprava-z-inkubacni-faze.pdf"
     },
     {
       "title": "Souhrnné výsledky výzkumů",
-      "url": "https://www.feelwell.cz/_files/ugd/638ac9_8ea6cebfc51b445086adcc5c5424e801.pdf"
+      "file": "uploads/dokumenty/souhrnne-vysledky-vyzkumu.pdf"
     },
     {
       "title": "Statistické analýzy z výzkumu",
-      "url": "https://www.feelwell.cz/_files/ugd/638ac9_f529e1292b96467f94ec0eb52e0cb4aa.pdf"
+      "file": "uploads/dokumenty/statisticke-analyzy-z-vyzkumu.pdf"
     },
     {
       "title": "Uživatelský výzkum",
-      "url": "https://www.feelwell.cz/_files/ugd/638ac9_84b5b8eb6f374eacb68929ef906760f3.pdf"
+      "file": "uploads/dokumenty/uzivatelsky-vyzkum.pdf"
     },
     {
       "title": "Data z výzkumu",
-      "url": "https://www.feelwell.cz/_files/ugd/638ac9_279e39987f754f928d31e1d710d763d4.xlsx?dn=FW%20Data%2C%20anonymizovan%C3%A1.xlsx"
+      "file": "uploads/dokumenty/fw-data-anonymizovana.xlsx"
     },
     {
       "title": "Záznamový arch z výzkumu",
-      "url": "https://www.feelwell.cz/_files/ugd/638ac9_8227ca0212f6443ba91a5a19c5707f57.pdf"
+      "file": "uploads/dokumenty/zaznamovy-arch-z-vyzkumu.pdf"
     },
     {
       "title": "Rešerše zahraničních projektů",
-      "url": "https://www.feelwell.cz/_files/ugd/638ac9_ac7784de048b45c4b27f7c004e88b912.pdf"
+      "file": "uploads/dokumenty/reserse-zahranicnich-projektu.pdf"
     }
   ],
   "status_title": "Stav hry",
