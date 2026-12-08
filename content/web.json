@@ -2,7 +2,7 @@
   "title": "FeelWell — vzdělávací hry o duševním zdraví pro děti a dospívající",
   "description": "FeelWell vyvíjí vzdělávací hry a programy o duševním zdraví pro děti a dospívající. Vlajkovou hrou je Daimoon, kterou nyní testujeme na devíti školách.",
   "og_description": "Vzdělávací hry a programy o duševním zdraví pro děti a dospívající. Poznejte hru Daimoon.",
-  "site_url": "https://crow-archduke.github.io/feelwell-web/",
-  "noindex": true,
+  "site_url": "https://www.feelwell.cz/",
+  "noindex": false,
   "plausible_domain": ""
 }
