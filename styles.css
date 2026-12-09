@@ -634,6 +634,39 @@ button{ font-family:inherit; cursor:pointer; }
 .footer-funding a{ color:rgba(240,244,245,.8); text-decoration:underline; text-underline-offset:2px; }
 .footer-funding a:hover{ color:#fff; }
 
+/* Privacy notice popup */
+.privacy-dialog{
+  width:min(720px, calc(100vw - 32px));
+  max-height:min(86vh, 900px);
+  padding:0; border:0; overflow:hidden;
+  border-radius:var(--radius-lg);
+  background:var(--cream); color:var(--ink);
+  box-shadow:0 30px 70px -20px rgba(0,0,0,.55);
+}
+.privacy-dialog[open]{ animation:privacy-in .28s var(--ease); }
+.privacy-dialog::backdrop{ background:rgba(10,8,20,.6); backdrop-filter:blur(4px); }
+html:has(.privacy-dialog[open]){ overflow:hidden; }
+@keyframes privacy-in{ from{ opacity:0; transform:translateY(14px); } }
+.privacy-dialog-inner{
+  max-height:min(86vh, 900px); overflow-y:auto; overscroll-behavior:contain;
+  padding:44px 48px 40px;
+}
+.privacy-close{
+  position:absolute; top:16px; right:16px; z-index:1;
+  display:flex; align-items:center; justify-content:center;
+  width:44px; height:44px; border-radius:50%;
+  background:#fff; color:var(--ink); border:1px solid var(--cream-deep);
+  cursor:pointer; transition:background-color .2s var(--ease);
+}
+.privacy-close:hover{ background:var(--cream-deep); }
+.privacy-dialog h2{ font-size:clamp(1.6rem, 3.2vw, 2.1rem); margin:0 52px .3em 0; }
+.privacy-updated{ font-size:.85rem; color:var(--ink-soft); margin-bottom:1.3em; }
+.privacy-intro{ font-size:1.05rem; }
+.privacy-section{ margin-top:22px; padding-top:20px; border-top:1px solid var(--cream-deep); }
+.privacy-section h3{ font-size:1.2rem; margin-bottom:.45em; }
+.privacy-section p{ margin:0; color:var(--ink-soft); }
+.privacy-section strong{ color:var(--ink); font-weight:600; }
+
 /* ---------- Reveal-on-scroll ---------- */
 .reveal{ opacity:0; transform:translateY(22px); transition:opacity .7s var(--ease), transform .7s var(--ease); }
 .reveal.is-visible{ opacity:1; transform:none; }
@@ -668,6 +701,8 @@ button{ font-family:inherit; cursor:pointer; }
   .lightbox-prev{ left:10px; }
   .lightbox-next{ right:10px; }
   .lightbox-nav{ width:42px; height:42px; }
+  .privacy-dialog-inner{ padding:60px 22px 28px; }
+  .privacy-close{ top:12px; right:12px; }
 }
 
 @media (prefers-reduced-motion: reduce){
@@ -675,4 +710,5 @@ button{ font-family:inherit; cursor:pointer; }
   .reveal{ opacity:1; transform:none; transition:none; }
   .hero-glow{ animation:none; }
   .vf-heading .vf-word{ transition:none; }
+  .privacy-dialog[open]{ animation:none; }
 }

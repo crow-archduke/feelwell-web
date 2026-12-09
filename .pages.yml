@@ -164,7 +164,23 @@ content:
         fields:
           - { name: title, label: Název, type: string }
           - { name: url, label: Odkaz, type: string }
-      - { name: privacy_url, label: Odkaz na Privacy policy, type: string }
+
+  - name: ochrana_udaju
+    label: Zásady ochrany osobních údajů
+    type: file
+    path: content/ochrana-udaju.json
+    format: json
+    fields:
+      - { name: title, label: Nadpis, type: string }
+      - { name: updated, label: Platnost / datum poslední změny, type: string }
+      - { name: intro, label: Úvodní odstavec, type: text }
+      - name: sections
+        label: Oddíly
+        type: object
+        list: true
+        fields:
+          - { name: heading, label: Nadpis oddílu, type: string }
+          - { name: text, label: Text, type: text, description: "Nový řádek = zalomení řádku. **tučně** = tučný text. Odrážky pište jako • na začátku řádku." }
 
   - name: skoly
     label: Pro školy
