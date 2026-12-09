@@ -282,3 +282,29 @@ if (vfHeadings.length && !window.matchMedia('(prefers-reduced-motion: reduce)').
 }
 
 document.querySelectorAll('.report-list a').forEach(a => a.addEventListener('click', () => track('Dokument otevren')));
+
+// Privacy notice popup: links with data-privacy-open, or the #ochrana-udaju address, open it
+const privacyDialog = document.getElementById('ochrana-udaju');
+if (privacyDialog && typeof privacyDialog.showModal === 'function') {
+  let privacyOpener = null;
+  const openPrivacy = () => { if (!privacyDialog.open) privacyDialog.showModal(); };
+  document.querySelectorAll('[data-privacy-open]').forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      privacyOpener = link;
+      openPrivacy();
+    });
+  });
+  privacyDialog.querySelectorAll('[data-privacy-close]').forEach(btn => {
+    btn.addEventListener('click', () => privacyDialog.close());
+  });
+  // a click on the dimmed backdrop lands on the dialog element itself
+  privacyDialog.addEventListener('click', (e) => { if (e.target === privacyDialog) privacyDialog.close(); });
+  privacyDialog.addEventListener('close', () => {
+    if (location.hash === '#ochrana-udaju') history.replaceState(null, '', location.pathname + location.search);
+    if (privacyOpener) privacyOpener.focus();
+    privacyOpener = null;
+  });
+  if (location.hash === '#ochrana-udaju') openPrivacy();
+  window.addEventListener('hashchange', () => { if (location.hash === '#ochrana-udaju') openPrivacy(); });
+}

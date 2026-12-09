@@ -358,7 +358,7 @@
           <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
           <label class="consent">
             <input type="checkbox" id="consent" name="consent" required>
-            <span>{{kontakt.consent_text}} <a href="{{paticka.privacy_url|attr}}" target="_blank" rel="noopener">Zásady ochrany osobních údajů</a></span>
+            <span>{{kontakt.consent_text}} <a href="#ochrana-udaju" data-privacy-open>Zásady ochrany osobních údajů</a></span>
           </label>
           <button type="submit" class="btn btn--primary">Odeslat</button>
         </form>
@@ -402,7 +402,7 @@
       <a href="#projekty">Projekty</a>
       <a href="#skoly">Pro školy</a>
       <a href="#kontakt">Kontakt</a>
-      <a href="{{paticka.privacy_url|attr}}" target="_blank" rel="noopener">Zásady ochrany osobních údajů</a>
+      <a href="#ochrana-udaju" data-privacy-open>Zásady ochrany osobních údajů</a>
     </nav>
   </div>
   <div class="container footer-bottom">
@@ -430,6 +430,23 @@
     <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="m8.6 6.6 7.8 7.8-7.8 7.8-1.4-1.4L13.6 14 7.2 8z"/></svg>
   </button>
 </div>
+
+<dialog class="privacy-dialog" id="ochrana-udaju" aria-labelledby="privacyTitle">
+  <div class="privacy-dialog-inner">
+    <button type="button" class="privacy-close" data-privacy-close aria-label="Zavřít">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M18.3 5.71 12 12l6.3 6.29-1.41 1.42L10.59 13.4 4.3 19.7l-1.42-1.41L9.17 12 2.88 5.71 4.3 4.29l6.29 6.3 6.29-6.3z"/></svg>
+    </button>
+    <h2 id="privacyTitle">{{ochrana_udaju.title}}</h2>
+    <p class="privacy-updated">{{ochrana_udaju.updated}}</p>
+    <p class="privacy-intro">{{ochrana_udaju.intro|h}}</p>
+    <!--each ochrana_udaju.sections-->
+    <section class="privacy-section">
+      <h3>{{item.heading}}</h3>
+      <p>{{item.text|h}}</p>
+    </section>
+    <!--/each-->
+  </div>
+</dialog>
 
 <script src="script.js?v={{js_v}}"></script>
 </body>

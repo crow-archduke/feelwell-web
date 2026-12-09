@@ -1,0 +1,35 @@
+{
+  "title": "Zásady ochrany osobních údajů",
+  "updated": "Platné od 9. 12. 2026",
+  "intro": "Na tomto webu zpracováváme co nejméně osobních údajů. Nepoužíváme cookies ani nástroje pro měření návštěvnosti. Níže najdete, jaké údaje zpracováváme, proč, jak dlouho a jaká máte práva.",
+  "sections": [
+    {
+      "heading": "Kdo vaše údaje zpracovává",
+      "text": "Správcem osobních údajů je **FeelWell, z.s.**\nSalvátorská 8, 110 00 Praha 1\nIČ 17662371\nE-mail: info@feelwell.cz"
+    },
+    {
+      "heading": "Kontaktní formulář a e-mail",
+      "text": "Když nám napíšete přes kontaktní formulář nebo přímo e-mailem, zpracováváme vaši e-mailovou adresu, text zprávy, informaci, za koho se ozýváte (pokud ji vyplníte), a další údaje, které do zprávy sami uvedete.\n\n**Účel:** odpovědět na váš dotaz a případně se domluvit na spolupráci.\n**Právní základ:** váš souhlas (čl. 6 odst. 1 písm. a) GDPR), který dáváte zaškrtnutím políčka u formuláře nebo odesláním e-mailu. Souhlas můžete kdykoli odvolat e-mailem na info@feelwell.cz. Odvolání nemá vliv na zpracování, které proběhlo před ním.\n**Doba uložení:** po dobu vyřizování dotazu a poté nejvýše 2 roky od poslední komunikace, pokud z ní nevznikne spolupráce.\n\nPoskytnutí údajů je dobrovolné, bez e-mailové adresy vám ale nemůžeme odpovědět. Formulář po odeslání otevře váš e-mailový program a zpráva k nám dorazí jako běžný e-mail."
+    },
+    {
+      "heading": "Návštěva webu",
+      "text": "Při každé návštěvě webu server automaticky zaznamenává technické údaje: IP adresu, datum a čas, navštívenou adresu a typ prohlížeče.\n\n**Účel:** zajištění provozu a bezpečnosti webu.\n**Právní základ:** oprávněný zájem na bezpečném a funkčním webu (čl. 6 odst. 1 písm. f) GDPR).\n**Doba uložení:** záznamy uchovává poskytovatel hostingu jen po krátkou dobu, zpravidla několik dní."
+    },
+    {
+      "heading": "Písma Google Fonts",
+      "text": "Web načítá písma ze služby Google Fonts. Váš prohlížeč se přitom spojí se servery společnosti Google, která tak získá vaši IP adresu a technické údaje o prohlížeči.\n\n**Účel:** jednotné zobrazení písma na všech zařízeních.\n**Právní základ:** oprávněný zájem na jednotném vzhledu webu (čl. 6 odst. 1 písm. f) GDPR).\n**Příjemce:** Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irsko. Údaje mohou být předány společnosti Google LLC v USA, která je certifikována v rámci EU–USA Data Privacy Framework."
+    },
+    {
+      "heading": "Komu údaje předáváme",
+      "text": "Vaše údaje neprodáváme a nepředáváme je k marketingovým účelům. Pracují s nimi jen poskytovatelé, bez kterých web a e-mail nefungují:\n• **THINline s.r.o.** (Český hosting), IČO 26747359 – provoz webu a e-mailové schránky,\n• **Google Ireland Limited** – písma Google Fonts.\nJiným subjektům údaje předáme jen tehdy, pokud nám to ukládá zákon."
+    },
+    {
+      "heading": "Cookies",
+      "text": "Tento web nepoužívá žádné cookies ani nástroje pro měření návštěvnosti a nezobrazuje reklamu. K automatizovanému rozhodování ani profilování nedochází."
+    },
+    {
+      "heading": "Vaše práva",
+      "text": "Máte právo:\n• požadovat přístup ke svým osobním údajům,\n• požadovat jejich opravu nebo výmaz,\n• požadovat omezení zpracování,\n• vznést námitku proti zpracování založenému na oprávněném zájmu,\n• na přenositelnost údajů, které jste nám poskytli se souhlasem,\n• kdykoli odvolat souhlas.\n\nStačí napsat na info@feelwell.cz, odpovíme nejpozději do jednoho měsíce.\n\nPokud máte za to, že s vašimi údaji nezacházíme v souladu s předpisy, můžete podat stížnost u **Úřadu pro ochranu osobních údajů**, Pplk. Sochora 27, 170 00 Praha 7, www.uoou.gov.cz."
+    }
+  ]
+}
