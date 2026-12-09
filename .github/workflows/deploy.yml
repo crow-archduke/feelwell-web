@@ -45,10 +45,11 @@ jobs:
           # mirror --reverse = upload local dist/ into the remote folder.
           # Files that exist only on the server are left alone (no --delete).
           # --no-perms keeps the hosting's default file permissions.
-          lftp -u "$SFTP_USER" --env-password -e "
+          lftp -c "
+            set cmd:fail-exit yes;
             set sftp:auto-confirm yes;
             set net:max-retries 3;
             set net:timeout 30;
-            mirror --reverse --no-perms --parallel=4 --verbose dist/ $REMOTE_DIR/;
-            bye
-          " "sftp://$SFTP_HOST"
+            open -u $SFTP_USER --env-password sftp://$SFTP_HOST;
+            mirror --reverse --no-perms --parallel=4 --verbose dist/ $REMOTE_DIR/
+          "
